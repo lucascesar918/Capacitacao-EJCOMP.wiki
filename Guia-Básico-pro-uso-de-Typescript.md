@@ -1,5 +1,3 @@
-# Guia Básio pro uso de Typescript
-
 ## Instalação e Configuração
 
 Vamos fazer, por enquanto, de forma mais simples e direta para buildar e testar o projeto. Em breve provavelmente usaremos um bundler (mas não precisa se preocupar com isso agora). Precisamos apenas do TypeScript instalado no projeto.
