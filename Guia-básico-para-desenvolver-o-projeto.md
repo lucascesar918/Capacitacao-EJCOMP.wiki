@@ -2,6 +2,8 @@
 
 Existem, por enquanto, dois arquivos principais de configuração: `package.json` e `tsconfig.json`. Um é o arquivo de configuração do Node e o outro do TypeScript, respectivamente. Felizmente, existem poucos pontos importantes pra se notar no arquivo de configuração de cada um.
 
+Antes de tudo, no projeto, quando for desenvolver lembrem de rodar `npm install`. Dessa forma, serão instaladas todas as dependências necessárias para o desenvolvimento.
+
 ## Configuração do Node
 
 ### Scripts
